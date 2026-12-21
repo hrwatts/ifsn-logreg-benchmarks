@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/ifsn-logreg-benchmarks",
+  "logical_date": "2026-12-19",
+  "result": "no_qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "5e98aaf08417f5f2ed92c33fc1128330402d4b45",
+  "configuration_sha256": "sha256:1e18d546b0040930c3243d7b7816c7d65f7f03c67c3c38125f706653349b37cf",
+  "plan_sha256": "sha256:db324b0140eb5c0784ba243a4b8185805af242400eade7dd32697505f2f61171",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-19.md",
+      "sha256": "sha256:b15a5ff971e2e4ce1264b0106586cdd87448038f87400e5e36e299362355bedd",
+      "bytes": 346
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:fb9be21825f96b78041b02903d5ee75678d8959176e9de613228698ba144a7ec",
+      "bytes": 265
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-ifsn-logreg",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-19T12:35:15.213Z",
+      "request_sha256": "sha256:ef5667357994c223337f4374ecdfa78d974f813a7bdfa87269e1fa951b580411",
+      "response_sha256": "sha256:7735dcb3cd5f111e13d5a9f798e7e5b42ffb870b273baf7fb2d8760e3310cf86",
+      "response_bytes": 15577
+    },
+    {
+      "source_id": "crossref-ifsn-logreg",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:16.102Z",
+      "request_sha256": "sha256:dec294ed124519abe92e414a7f32b63115d412b817fe2c7f4d0619f512646b3d",
+      "response_sha256": "sha256:5c8ffc2b9b108cf61bfee7ef2b18cde6c2f65f9d5178b441e6d4497a5831455f",
+      "response_bytes": 862430
+    },
+    {
+      "source_id": "crossref-ifsn-logreg",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:18.851Z",
+      "request_sha256": "sha256:0ebb90bc3827ad1bf6d97150ec2ce5cb09c82b6c93c47e1e26004b0e6de9bbf7",
+      "response_sha256": "sha256:9e0813b828c82bf6367e3632a0495038a8e5316e3b3edcd82eb25533500b3937",
+      "response_bytes": 820002
+    },
+    {
+      "source_id": "crossref-ifsn-logreg",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:21.517Z",
+      "request_sha256": "sha256:10acd4563aa8992e152e5b6dd3014986a275ce11b20c443881da213b9606624d",
+      "response_sha256": "sha256:02c9622297da4800162b7a27c843a0b147f9cbd56ffb7f1d4aae4f443d87b2ea",
+      "response_bytes": 889707
+    },
+    {
+      "source_id": "crossref-ifsn-logreg",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:24.279Z",
+      "request_sha256": "sha256:71dd098943a7bcaff0d4a23b8e46ee9124a20b6ed3f1774663c49d709873694f",
+      "response_sha256": "sha256:a55302a2147ce85eb3cd2a319683b4eb1a73ac58cc0505ea68b1aa6a42ddb35a",
+      "response_bytes": 889225
+    },
+    {
+      "source_id": "crossref-ifsn-logreg",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:26.924Z",
+      "request_sha256": "sha256:a8454c8c005b628e68f23431a36a069c11f21cccd5eaf856c5d01828eae97854",
+      "response_sha256": "sha256:1fcca727eea418f6bf3a9c9f167a581b821873dde8d1f2bf1b87b7b566899c2f",
+      "response_bytes": 980948
+    }
+  ],
+  "selection": {
+    "evaluated": 508,
+    "accepted": 0,
+    "rejected": 508,
+    "rejected_by_reason": {
+      "older_than_maximum_age": 508
+    }
+  },
+  "accepted_items": [],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-19/hrwatts-ifsn-logreg-benchmarks/plans/1e18d546b0040930c3243d7b7816c7d65f7f03c67c3c38125f706653349b37cf/plan.json",
+    "snapshots_path": "2026-12-19/hrwatts-ifsn-logreg-benchmarks/snapshots",
+    "retained_snapshots": 6,
+    "retained_decisions": 508,
+    "content_sha256": "sha256:db324b0140eb5c0784ba243a4b8185805af242400eade7dd32697505f2f61171"
+  }
+}
